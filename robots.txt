@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kimdoyu11.github.io/nv-field-report/sitemap.xml
